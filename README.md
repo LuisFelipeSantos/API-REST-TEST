@@ -9,6 +9,10 @@ API REST em Java para criar, consultar, atualizar e excluir tarefas. Projeto de 
 
 ## Executar
 
+No Windows deste computador, clique duas vezes em `iniciar-api.cmd`. Deixe a janela aberta enquanto usa a API.
+
+Ou, com Java e Maven configurados no terminal:
+
 ```bash
 mvn spring-boot:run
 ```
